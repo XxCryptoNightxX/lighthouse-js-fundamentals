@@ -1,5 +1,7 @@
 lighthouse-js-fundamentals
 
+![JavaScript](https://img.shields.io/badge/JavaScript-725900?style=flat-square&logo=javascript&logoColor=white)
+
 This read me is fake. I'm just thinkering around
 
 
